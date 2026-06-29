@@ -12,7 +12,8 @@ import {
   NodeChange,
   EdgeChange,
 } from "@xyflow/react";
-import { ArrowRight } from "lucide-react";
+import { ArrowRight, BookOpen, Video } from "lucide-react";
+import { Sheet, SheetContent, SheetHeader, SheetTitle, SheetTrigger } from "@/components/ui/sheet";
 import "@xyflow/react/dist/style.css";
 
 const initialNodes: Node[] = [
@@ -113,12 +114,49 @@ export default function DashboardPage() {
         </ReactFlow>
       </div>
       <div className="flex justify-center w-full mt-6">
-        <button
-          type="button"
-          className="bg-[#B45309] hover:bg-[#92400e] text-[#F5F5F0] px-8 py-4 rounded-full text-base font-medium flex items-center gap-2 transition-transform hover:scale-105 shadow-lg"
-        >
-          Generate My Learning Roadmap <ArrowRight size={18} />
-        </button>
+        <Sheet>
+          <SheetTrigger
+            render={
+              <button
+                type="button"
+                className="bg-[#B45309] hover:bg-[#92400e] text-[#F5F5F0] px-8 py-4 rounded-full text-base font-medium flex items-center gap-2 transition-transform hover:scale-105 shadow-lg"
+              />
+            }
+          >
+            Generate My Learning Roadmap <ArrowRight size={18} />
+          </SheetTrigger>
+          <SheetContent className="bg-[#1A1614] border-stone-800 text-[#F5F5F0] w-full sm:max-w-md overflow-y-auto">
+            <SheetHeader>
+              <SheetTitle className="text-[#F5F5F0] font-serif text-2xl">Your Custom Roadmap</SheetTitle>
+            </SheetHeader>
+            <div className="flex flex-col gap-6 mt-8">
+              {/* Step 1 */}
+              <div className="bg-[#292524] border border-stone-800 rounded-xl p-5 flex gap-4 items-start">
+                <BookOpen className="text-amber-600 mt-1" size={24} />
+                <div>
+                  <div className="font-semibold text-[#F5F5F0]">Step 1: Agile Methodologies</div>
+                  <a href="#" className="text-amber-600 hover:text-amber-500 text-sm font-medium underline">View Coursera Course</a>
+                </div>
+              </div>
+              {/* Step 2 */}
+              <div className="bg-[#292524] border border-stone-800 rounded-xl p-5 flex gap-4 items-start">
+                <BookOpen className="text-amber-600 mt-1" size={24} />
+                <div>
+                  <div className="font-semibold text-[#F5F5F0]">Step 2: JIRA Workflow Configuration</div>
+                  <a href="#" className="text-amber-600 hover:text-amber-500 text-sm font-medium underline">Read Atlassian Docs</a>
+                </div>
+              </div>
+              {/* Step 3 */}
+              <div className="bg-[#292524] border border-stone-800 rounded-xl p-5 flex gap-4 items-start">
+                <Video className="text-amber-600 mt-1" size={24} />
+                <div>
+                  <div className="font-semibold text-[#F5F5F0]">Step 3: Basic SQL</div>
+                  <a href="#" className="text-amber-600 hover:text-amber-500 text-sm font-medium underline">Interactive Codecademy Module</a>
+                </div>
+              </div>
+            </div>
+          </SheetContent>
+        </Sheet>
       </div>
     </div>
   );
