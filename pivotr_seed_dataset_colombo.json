@@ -1,0 +1,122 @@
+[
+  {
+    "job_id": "role_cmb_real_006",
+    "job_title": "Software Engineer - Backend (Java)",
+    "employer": "WSO2",
+    "industry_sector": "Sri Lankan IT Market (Colombo)",
+    "required_skills": ["Java", "Spring Boot", "Microservices Architecture", "API Security", "Open Source Development"],
+    "raw_description": "Join our core engineering team to build scalable middleware and identity management solutions. Requires deep expertise in Java and Spring Boot, understanding of distributed systems, and a passion for open-source contributions. You will optimize complex microservices for global enterprise clients."
+  },
+  {
+    "job_id": "role_cmb_real_007",
+    "job_title": "Associate DevOps Engineer",
+    "employer": "Sysco LABS",
+    "industry_sector": "Sri Lankan IT Market (Colombo)",
+    "required_skills": ["AWS", "Docker", "Kubernetes", "CI/CD Pipelines", "Terraform"],
+    "raw_description": "We are looking for an Associate DevOps Engineer to streamline our deployment pipelines for the foodservice industry. You will containerize applications using Docker, manage AWS infrastructure via Terraform, and ensure high availability across multiple staging and production environments."
+  },
+  {
+    "job_id": "role_cmb_real_008",
+    "job_title": "Tech Lead - Frontend",
+    "employer": "99x",
+    "industry_sector": "Sri Lankan IT Market (Colombo)",
+    "required_skills": ["React.js", "TypeScript", "State Management", "Mentorship", "System Design"],
+    "raw_description": "Lead a squad of frontend engineers building SaaS products for European markets. You must architect scalable React/TypeScript applications, conduct rigorous code reviews, mentor junior developers, and collaborate directly with Norwegian product owners."
+  },
+  {
+    "job_id": "role_cmb_real_009",
+    "job_title": "Data Engineer",
+    "employer": "London Stock Exchange Group (LSEG) Sri Lanka",
+    "industry_sector": "Sri Lankan IT Market (Colombo)",
+    "required_skills": ["Python", "SQL", "Apache Spark", "ETL Pipelines", "Data Warehousing"],
+    "raw_description": "Design and maintain high-performance data pipelines for global financial markets. Requires strong Python and SQL skills to extract, transform, and load massive datasets into our centralized data warehouse, ensuring data integrity and low-latency access for quantitative analysts."
+  },
+  {
+    "job_id": "role_cmb_real_010",
+    "job_title": "UI/UX Designer",
+    "employer": "Creative Software",
+    "industry_sector": "Sri Lankan IT Market (Colombo)",
+    "required_skills": ["Figma", "Wireframing", "User Research", "Prototyping", "Design Systems"],
+    "raw_description": "Create intuitive, user-centric interfaces for our Scandinavian client portfolio. Responsibilities include conducting user research, building high-fidelity prototypes in Figma, and maintaining scalable design systems while working closely with frontend developers to ensure design accuracy."
+  },
+  {
+    "job_id": "role_cmb_real_011",
+    "job_title": "Quality Assurance Automation Engineer",
+    "employer": "IFS Research & Development",
+    "industry_sector": "Sri Lankan IT Market (Colombo)",
+    "required_skills": ["Selenium", "C#", "Test Automation", "API Testing", "Agile Testing"],
+    "raw_description": "Automate testing for our enterprise ERP solutions. You will write robust C# automation scripts using Selenium, conduct API testing via Postman, and integrate automated test suites into our continuous deployment pipelines to minimize manual regression testing."
+  },
+  {
+    "job_id": "role_cmb_real_012",
+    "job_title": "Cloud Security Engineer",
+    "employer": "Virtusa",
+    "industry_sector": "Sri Lankan IT Market (Colombo)",
+    "required_skills": ["Azure Security", "Penetration Testing", "Vulnerability Assessment", "Compliance (ISO 27001)", "SIEM"],
+    "raw_description": "Secure our enterprise cloud infrastructure. You will conduct regular vulnerability assessments, monitor SIEM dashboards for threat detection, enforce ISO 27001 compliance standards, and implement robust security policies across Azure environments."
+  },
+  {
+    "job_id": "role_cmb_real_013",
+    "job_title": "Machine Learning Engineer",
+    "employer": "Dialog Axiata Analytics",
+    "industry_sector": "Sri Lankan IT Market (Colombo)",
+    "required_skills": ["Python", "TensorFlow/PyTorch", "Predictive Modeling", "NLP", "Model Deployment"],
+    "raw_description": "Build predictive models to analyze telecom consumer behavior. Requires hands-on experience with Python and ML frameworks (TensorFlow/PyTorch) to develop churn prediction algorithms and deploy natural language processing models for customer service automation."
+  },
+  {
+    "job_id": "role_cmb_real_014",
+    "job_title": "Scrum Master",
+    "employer": "Pearson Lanka",
+    "industry_sector": "Sri Lankan IT Market (Colombo)",
+    "required_skills": ["Agile Coaching", "Sprint Facilitation", "Jira", "Blocker Resolution", "Metrics Tracking"],
+    "raw_description": "Facilitate agile ceremonies for multiple educational technology squads. You will coach teams on Scrum methodologies, track sprint velocity in Jira, remove day-to-day blockers, and ensure continuous delivery of features for our global learning platforms."
+  },
+  {
+    "job_id": "role_cmb_real_015",
+    "job_title": "Mobile App Developer (Flutter)",
+    "employer": "Mitra Innovation",
+    "industry_sector": "Sri Lankan IT Market (Colombo)",
+    "required_skills": ["Flutter", "Dart", "Cross-Platform Development", "REST APIs", "Mobile UI/UX"],
+    "raw_description": "Develop high-performance cross-platform mobile applications using Flutter and Dart. You will integrate REST APIs, ensure smooth UI performance on both iOS and Android, and publish apps to the App Store and Google Play."
+  },
+  {
+    "job_id": "role_cmb_real_016",
+    "job_title": "Site Reliability Engineer (SRE)",
+    "employer": "Zone24x7",
+    "industry_sector": "Sri Lankan IT Market (Colombo)",
+    "required_skills": ["Incident Management", "Observability (Datadog/Prometheus)", "Linux System Admin", "Python/Bash Scripting", "Capacity Planning"],
+    "raw_description": "Ensure the reliability and uptime of our retail technology platforms. You will set up comprehensive observability tools, automate system recovery using Python/Bash, and participate in incident response and post-mortem analysis."
+  },
+  {
+    "job_id": "role_cmb_real_017",
+    "job_title": "Business Intelligence (BI) Analyst",
+    "employer": "John Keells IT",
+    "industry_sector": "Sri Lankan IT Market (Colombo)",
+    "required_skills": ["Power BI", "Data Visualization", "SQL", "Stakeholder Reporting", "Data Warehousing"],
+    "raw_description": "Transform raw corporate data into actionable business intelligence. You will write complex SQL queries, design interactive Power BI dashboards, and present data-driven insights to senior management across the logistics and retail sectors."
+  },
+  {
+    "job_id": "role_cmb_real_018",
+    "job_title": "Full Stack Developer (MEAN)",
+    "employer": "hSenid Business Solutions",
+    "industry_sector": "Sri Lankan IT Market (Colombo)",
+    "required_skills": ["MongoDB", "Express.js", "Angular", "Node.js", "HRIS Domain Knowledge"],
+    "raw_description": "Join the team building next-generation HRIS software. You will work across the entire MEAN stack, optimizing database queries in MongoDB, building scalable Node.js APIs, and creating dynamic employee portals using Angular."
+  },
+  {
+    "job_id": "role_cmb_real_019",
+    "job_title": "Product Owner",
+    "employer": "Cambio Software Engineering",
+    "industry_sector": "Sri Lankan IT Market (Colombo)",
+    "required_skills": ["Product Backlog Management", "Healthcare Domain Knowledge", "User Story Creation", "Stakeholder Alignment", "Agile Product Management"],
+    "raw_description": "Drive the product vision for our healthcare information systems. You will manage the product backlog, write detailed user stories, prioritize features based on clinical requirements, and act as the bridge between Swedish healthcare providers and the Colombo engineering team."
+  },
+  {
+    "job_id": "role_cmb_real_020",
+    "job_title": "Junior Cloud Architect",
+    "employer": "Ascentic",
+    "industry_sector": "Sri Lankan IT Market (Colombo)",
+    "required_skills": ["AWS/GCP", "Infrastructure Design", "Cost Optimization", "Serverless Architecture", "Microservices"],
+    "raw_description": "Assist in designing cloud-native architectures for Swedish startups. You will help implement serverless computing solutions, conduct cloud cost optimization, and ensure infrastructure designs meet strict European data privacy regulations."
+  }
+]
