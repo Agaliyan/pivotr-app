@@ -1,0 +1,66 @@
+{
+  "metadata": {
+    "dataset_id": "pivotr-real-sl-tech-entry-level-additions-2026-08-23",
+    "collection_timestamp": "2026-08-23T19:45:00+05:30",
+    "collection_policy": "Publicly accessible official career pages and current public job-board detail pages only. Evidence is conservatively paraphrased from the cited source.",
+    "purpose": "Improve entry-level, support, business analysis, quality assurance, and implementation-pathway representation."
+  },
+  "records": [
+    {
+      "posting_id": "sltech-2026-0051",
+      "source_url": "https://sysco.wd5.myworkdayjobs.com/en-US/syscocareers/job/Intern---Quality-Engineer_R215870-1",
+      "source_name": "Sysco careers",
+      "source_type": "official_company_careers",
+      "employer": "Sysco LABS Sri Lanka",
+      "original_title": "Intern - Quality Engineer",
+      "location": "Sri Lanka",
+      "posted_date_text": "Posted 30+ days ago; verified 2026-08-23",
+      "access_status": "accessible",
+      "verification_status": "verified_accessible",
+      "evidence": "The official career page describes an intern role gaining hands-on software testing experience, including manual testing through creating and executing test cases, documenting bugs, and supporting functional, exploratory, usability, and regression testing with developers and QA team members.",
+      "extracted_skills": ["Software Testing", "Manual Testing", "Regression Testing"]
+    },
+    {
+      "posting_id": "sltech-2026-0052",
+      "source_url": "https://applova.io/careers/business-analyst",
+      "source_name": "Applova careers",
+      "source_type": "official_company_careers",
+      "employer": "Applova",
+      "original_title": "Business Analyst",
+      "location": "Sri Lankan Development Center",
+      "posted_date_text": "Accessible and verified 2026-08-23",
+      "access_status": "accessible",
+      "verification_status": "verified_accessible",
+      "evidence": "The official Sri Lankan career page describes business analysis work translating product vision into business requirements, helping document business requirements, maintaining a backlog of user stories, collaborating with development and QA teams, and understanding business processes and system integrations.",
+      "extracted_skills": ["Business Analysis", "Requirements Gathering", "Systems Integration"]
+    },
+    {
+      "posting_id": "sltech-2026-0053",
+      "source_url": "https://techoneglobal.com/jobs/associate-systems-engineer/",
+      "source_name": "Tech One Global careers",
+      "source_type": "official_company_careers",
+      "employer": "Tech One Global Lanka",
+      "original_title": "Associate Systems Engineer",
+      "location": "Sri Lanka",
+      "posted_date_text": "Accessible and verified 2026-08-23",
+      "access_status": "accessible",
+      "verification_status": "verified_accessible",
+      "evidence": "The official Sri Lankan role covers technical support, troubleshooting customer technical issues, monitoring systems and infrastructure, maintaining operating systems and system-management tools, meeting SLA commitments, and supporting systems and networking solutions.",
+      "extracted_skills": ["Technical Support", "Troubleshooting", "Systems Administration", "Networking"]
+    },
+    {
+      "posting_id": "sltech-2026-0054",
+      "source_url": "https://itpro.lk/job/14789/trainee-implementation-consultant-at-enhanzer/",
+      "source_name": "ITPro.lk",
+      "source_type": "public_job_board",
+      "employer": "Enhanzer",
+      "original_title": "Trainee Implementation Consultant",
+      "location": "Negombo, Sri Lanka",
+      "posted_date_text": "Posted 2026-08-23",
+      "access_status": "accessible",
+      "verification_status": "verified_accessible",
+      "evidence": "The current trainee role supports Cloud ERP implementation through business process mapping, identifying functional requirements, configuring ERP modules, data migration, Microsoft Excel, documentation, post-implementation support, functional testing, and user acceptance testing (UAT).",
+      "extracted_skills": ["ERP", "Business Analysis", "Requirements Gathering", "Microsoft Excel", "UAT", "Technical Support"]
+    }
+  ]
+}

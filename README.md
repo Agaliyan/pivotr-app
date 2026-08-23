@@ -1,36 +1,67 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Pivotr
 
-## Getting Started
+Pivotr translates prior work experience into grounded Sri Lankan technology
+career matches, validates skill gaps, and renders deterministic learning
+roadmaps.
 
-First, run the development server:
+## Requirements
+
+- Node.js and npm
+- A Supabase project with `pgvector`
+- A Groq API key
+
+## Local Setup
+
+1. Install dependencies:
+
+   ```bash
+   npm install
+   ```
+
+2. Create `.env.local` from `.env.example` and add the project credentials.
+
+3. Run the SQL migrations in `supabase/migrations` against the Supabase
+   project. The Phase 1 migration adds authentication profiles, consent,
+   analyses, saved roadmaps, roadmap steps, learning resources, and RLS.
+
+4. Configure Supabase Auth:
+
+   ```text
+   Site URL: http://localhost:3000
+   Redirect URL: http://localhost:3000/**
+   ```
+
+5. Start the development server:
+
+   ```bash
+   npm run dev
+   ```
+
+Open [http://localhost:3000](http://localhost:3000).
+
+## Seed Job Data
+
+The ingestion script reads `pivotr_seed_dataset_colombo.json`, generates local
+MiniLM embeddings, and inserts the role records into `local_tech_jobs`:
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+npx tsx scripts/ingest.ts
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Verification
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```bash
+npm run test:roadmap
+npm run lint
+npx tsc --noEmit
+npm run build
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+The real-model smoke test requires `GROQ_API_KEY`:
 
-## Learn More
+```bash
+npm run smoke:generate
+```
 
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Do not commit `.env.local` or expose `SUPABASE_SERVICE_ROLE_KEY` to browser
+code.

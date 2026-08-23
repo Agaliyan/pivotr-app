@@ -3,6 +3,7 @@ import { loadEnvConfig } from "@next/env";
 import { POST } from "../src/app/api/generate/route";
 
 loadEnvConfig(process.cwd());
+process.env.PIVOTR_SMOKE_BYPASS_AUTH = "true";
 
 type SmokeRequest = {
   userBio: string;
@@ -10,7 +11,12 @@ type SmokeRequest = {
   selectedRole: {
     job_title: string;
     required_skills: string[];
-    matchPercentage: number;
+    evidenceMappings?: Array<{
+      userSkill: string;
+      sourceEvidence: string;
+      requiredSkill: string;
+      reasoning: string;
+    }>;
   };
 };
 
@@ -91,7 +97,14 @@ async function main() {
         "ETL Pipelines",
         "Data Warehousing",
       ],
-      matchPercentage: 72,
+      evidenceMappings: [
+        {
+          userSkill: "Basic SQL",
+          sourceEvidence: "basic SQL query experience",
+          requiredSkill: "SQL",
+          reasoning: "Basic SQL is a direct prerequisite for production SQL.",
+        },
+      ],
     },
   });
   const sqlGap = dataEngineer.gapPaths.find(
@@ -127,7 +140,6 @@ async function main() {
         "Prototyping",
         "Design Systems",
       ],
-      matchPercentage: 84,
     },
   });
   const coveredRequirements = new Set(
@@ -142,6 +154,44 @@ async function main() {
     ),
     false,
   );
+
+  const chefQa = await runCase("Chef to QA translation", {
+    userBio:
+      "I have worked as a chef for four years, managing kitchen inventory, coordinating busy service periods, and following food safety checks.",
+    extractedSkills: [
+      "Inventory and Logistics Operations",
+      "Operational Coordination",
+      "Quality Verification",
+      "Process and SOP Compliance",
+    ],
+    selectedRole: {
+      job_title: "Intern Quality Assurance Engineer",
+      required_skills: ["Manual Testing", "Regression Testing"],
+      evidenceMappings: [
+        {
+          userSkill: "Quality Verification",
+          sourceEvidence: "following food safety checks",
+          requiredSkill: "Manual Testing",
+          reasoning:
+            "Experience verifying outputs against standards is a direct foundation for structured software quality assurance.",
+        },
+        {
+          userSkill: "Process and SOP Compliance",
+          sourceEvidence: "following food safety checks",
+          requiredSkill: "Regression Testing",
+          reasoning:
+            "Disciplined SOP execution supports repeatable test procedures and regression checks.",
+        },
+      ],
+    },
+  });
+
+  assert.equal(chefQa.coveredSkills.length, 0);
+  assert.deepEqual(
+    chefQa.gapPaths.map(({ gapSkill }) => gapSkill).sort(),
+    ["Manual Testing", "Regression Testing"],
+  );
+  assert.ok(chefQa.gapPaths.every(({ transferableSkill }) => transferableSkill));
 }
 
 void main();

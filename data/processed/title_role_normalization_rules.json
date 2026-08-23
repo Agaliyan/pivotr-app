@@ -1,0 +1,30 @@
+{
+  "version": "2026-08-23",
+  "description": "Conservative title and role-family normalization rules for the real Sri Lankan technology job-posting pilot.",
+  "seniority_rules": [
+    { "seniority": "intern", "patterns": ["intern", "internship", "trainee", "fresher", "graduate"] },
+    { "seniority": "junior", "patterns": ["junior", "associate"] },
+    { "seniority": "mid", "patterns": ["software engineer", "developer", "analyst", "executive", "engineer"] },
+    { "seniority": "senior", "patterns": ["senior", "lead", "principal", "staff", "manager", "architect"] }
+  ],
+  "role_family_rules": [
+    { "role_family": "Software Engineering", "patterns": ["software engineer", "developer", "full stack", "frontend", "backend", "java", ".net", "golang", "python", "shopify", "web developers"] },
+    { "role_family": "Mobile Engineering", "patterns": ["mobile", "react native", "ios", "flutter"] },
+    { "role_family": "Data/BI/AI", "patterns": ["data engineer", "data analytics", "ai/ml", "automation engineer"] },
+    { "role_family": "QA/Cybersecurity", "patterns": ["quality assurance", "qa", "security", "cyber", "soc"] },
+    { "role_family": "Cloud/DevOps/Infrastructure/Support", "patterns": ["devops", "site reliability", "infrastructure", "platform", "technical support", "it executive"] },
+    { "role_family": "UI/UX/Business Analysis/Product", "patterns": ["ui", "ux", "designer", "business analyst", "digital business analyst", "product"] }
+  ],
+  "category_rules": [
+    { "category": "Software/Web/Mobile", "role_families": ["Software Engineering", "Mobile Engineering"] },
+    { "category": "Data/BI/AI", "role_families": ["Data/BI/AI"] },
+    { "category": "QA/Cybersecurity", "role_families": ["QA/Cybersecurity"] },
+    { "category": "Cloud/DevOps/Infrastructure/Technical Support", "role_families": ["Cloud/DevOps/Infrastructure/Support"] },
+    { "category": "UI/UX/Business Analysis/Product", "role_families": ["UI/UX/Business Analysis/Product"] }
+  ],
+  "normalization_notes": [
+    "Employer names stay only in raw evidence for internal provenance.",
+    "Processed searchable profiles are normalized by role family and explicitly supported skills, not by employer branding.",
+    "A seniority label is assigned from the original title only when the title itself supports it; otherwise mid is used for professional non-senior engineer/analyst titles."
+  ]
+}

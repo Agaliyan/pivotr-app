@@ -1,0 +1,32 @@
+{
+  "generated_at": "2026-08-23T15:22:54.652Z",
+  "dataset_version": "real-sl-tech-2026-08-23-v1",
+  "source_dataset_ids": [
+    "pivotr-real-sl-tech-jobs-pilot-2026-08-23",
+    "pivotr-real-sl-tech-entry-level-additions-2026-08-23"
+  ],
+  "collected_postings": 54,
+  "active_verified_postings": 46,
+  "excluded_stale_or_expired_postings": 8,
+  "employer_neutral_role_profiles": 31,
+  "active_entry_profiles": 4,
+  "role_family_profile_balance": {
+    "Business Analysis and Product": 2,
+    "Cloud and Infrastructure": 2,
+    "Cybersecurity": 1,
+    "Data and AI": 3,
+    "Design": 2,
+    "Implementation and Support": 3,
+    "Quality Assurance": 2,
+    "Software Engineering": 16
+  },
+  "seniority_profile_balance": {
+    "senior": 9,
+    "mid": 18,
+    "intern": 2,
+    "trainee": 1,
+    "junior": 1
+  },
+  "duplicate_source_urls": 0,
+  "duplicate_content_hashes": 0
+}

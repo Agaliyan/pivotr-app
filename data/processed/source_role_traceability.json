@@ -1,0 +1,234 @@
+[
+  {
+    "job_id": "role-real-sl-tech-2026-08-23-v1-backend-cpp-senior",
+    "profile_key": "backend-cpp:senior",
+    "source_posting_ids": [
+      "sltech-2026-0014"
+    ]
+  },
+  {
+    "job_id": "role-real-sl-tech-2026-08-23-v1-backend-python-senior",
+    "profile_key": "backend-python:senior",
+    "source_posting_ids": [
+      "sltech-2026-0015"
+    ]
+  },
+  {
+    "job_id": "role-real-sl-tech-2026-08-23-v1-business-analysis-mid",
+    "profile_key": "business-analysis:mid",
+    "source_posting_ids": [
+      "sltech-2026-0043",
+      "sltech-2026-0052"
+    ]
+  },
+  {
+    "job_id": "role-real-sl-tech-2026-08-23-v1-business-analysis-senior",
+    "profile_key": "business-analysis:senior",
+    "source_posting_ids": [
+      "sltech-2026-0007"
+    ]
+  },
+  {
+    "job_id": "role-real-sl-tech-2026-08-23-v1-commerce-web-development-mid",
+    "profile_key": "commerce-web-development:mid",
+    "source_posting_ids": [
+      "sltech-2026-0045"
+    ]
+  },
+  {
+    "job_id": "role-real-sl-tech-2026-08-23-v1-cybersecurity-senior",
+    "profile_key": "cybersecurity:senior",
+    "source_posting_ids": [
+      "sltech-2026-0003",
+      "sltech-2026-0022"
+    ]
+  },
+  {
+    "job_id": "role-real-sl-tech-2026-08-23-v1-data-engineering-mid",
+    "profile_key": "data-engineering:mid",
+    "source_posting_ids": [
+      "sltech-2026-0036"
+    ]
+  },
+  {
+    "job_id": "role-real-sl-tech-2026-08-23-v1-data-engineering-senior",
+    "profile_key": "data-engineering:senior",
+    "source_posting_ids": [
+      "sltech-2026-0009",
+      "sltech-2026-0010"
+    ]
+  },
+  {
+    "job_id": "role-real-sl-tech-2026-08-23-v1-devops-sre-mid",
+    "profile_key": "devops-sre:mid",
+    "source_posting_ids": [
+      "sltech-2026-0028",
+      "sltech-2026-0034",
+      "sltech-2026-0038"
+    ]
+  },
+  {
+    "job_id": "role-real-sl-tech-2026-08-23-v1-devops-sre-senior",
+    "profile_key": "devops-sre:senior",
+    "source_posting_ids": [
+      "sltech-2026-0011",
+      "sltech-2026-0013"
+    ]
+  },
+  {
+    "job_id": "role-real-sl-tech-2026-08-23-v1-frontend-web-mid",
+    "profile_key": "frontend-web:mid",
+    "source_posting_ids": [
+      "sltech-2026-0042"
+    ]
+  },
+  {
+    "job_id": "role-real-sl-tech-2026-08-23-v1-full-stack-dotnet-mid",
+    "profile_key": "full-stack-dotnet:mid",
+    "source_posting_ids": [
+      "sltech-2026-0039"
+    ]
+  },
+  {
+    "job_id": "role-real-sl-tech-2026-08-23-v1-full-stack-java-mid",
+    "profile_key": "full-stack-java:mid",
+    "source_posting_ids": [
+      "sltech-2026-0033"
+    ]
+  },
+  {
+    "job_id": "role-real-sl-tech-2026-08-23-v1-full-stack-web-mid",
+    "profile_key": "full-stack-web:mid",
+    "source_posting_ids": [
+      "sltech-2026-0037"
+    ]
+  },
+  {
+    "job_id": "role-real-sl-tech-2026-08-23-v1-general-software-engineering-intern",
+    "profile_key": "general-software-engineering:intern",
+    "source_posting_ids": [
+      "sltech-2026-0004",
+      "sltech-2026-0050"
+    ]
+  },
+  {
+    "job_id": "role-real-sl-tech-2026-08-23-v1-general-software-engineering-mid",
+    "profile_key": "general-software-engineering:mid",
+    "source_posting_ids": [
+      "sltech-2026-0002",
+      "sltech-2026-0019",
+      "sltech-2026-0021",
+      "sltech-2026-0030"
+    ]
+  },
+  {
+    "job_id": "role-real-sl-tech-2026-08-23-v1-general-software-engineering-senior",
+    "profile_key": "general-software-engineering:senior",
+    "source_posting_ids": [
+      "sltech-2026-0012",
+      "sltech-2026-0020",
+      "sltech-2026-0031"
+    ]
+  },
+  {
+    "job_id": "role-real-sl-tech-2026-08-23-v1-geospatial-software-senior",
+    "profile_key": "geospatial-software:senior",
+    "source_posting_ids": [
+      "sltech-2026-0017"
+    ]
+  },
+  {
+    "job_id": "role-real-sl-tech-2026-08-23-v1-implementation-consulting-trainee",
+    "profile_key": "implementation-consulting:trainee",
+    "source_posting_ids": [
+      "sltech-2026-0054"
+    ]
+  },
+  {
+    "job_id": "role-real-sl-tech-2026-08-23-v1-machine-learning-mid",
+    "profile_key": "machine-learning:mid",
+    "source_posting_ids": [
+      "sltech-2026-0001"
+    ]
+  },
+  {
+    "job_id": "role-real-sl-tech-2026-08-23-v1-mobile-flutter-mid",
+    "profile_key": "mobile-flutter:mid",
+    "source_posting_ids": [
+      "sltech-2026-0005"
+    ]
+  },
+  {
+    "job_id": "role-real-sl-tech-2026-08-23-v1-mobile-ios-mid",
+    "profile_key": "mobile-ios:mid",
+    "source_posting_ids": [
+      "sltech-2026-0032"
+    ]
+  },
+  {
+    "job_id": "role-real-sl-tech-2026-08-23-v1-mobile-react-native-mid",
+    "profile_key": "mobile-react-native:mid",
+    "source_posting_ids": [
+      "sltech-2026-0046"
+    ]
+  },
+  {
+    "job_id": "role-real-sl-tech-2026-08-23-v1-quality-assurance-intern",
+    "profile_key": "quality-assurance:intern",
+    "source_posting_ids": [
+      "sltech-2026-0006",
+      "sltech-2026-0051"
+    ]
+  },
+  {
+    "job_id": "role-real-sl-tech-2026-08-23-v1-quality-assurance-mid",
+    "profile_key": "quality-assurance:mid",
+    "source_posting_ids": [
+      "sltech-2026-0041",
+      "sltech-2026-0048"
+    ]
+  },
+  {
+    "job_id": "role-real-sl-tech-2026-08-23-v1-technical-support-junior",
+    "profile_key": "technical-support:junior",
+    "source_posting_ids": [
+      "sltech-2026-0053"
+    ]
+  },
+  {
+    "job_id": "role-real-sl-tech-2026-08-23-v1-technical-support-mid",
+    "profile_key": "technical-support:mid",
+    "source_posting_ids": [
+      "sltech-2026-0008"
+    ]
+  },
+  {
+    "job_id": "role-real-sl-tech-2026-08-23-v1-ui-ux-design-mid",
+    "profile_key": "ui-ux-design:mid",
+    "source_posting_ids": [
+      "sltech-2026-0040",
+      "sltech-2026-0049"
+    ]
+  },
+  {
+    "job_id": "role-real-sl-tech-2026-08-23-v1-ui-ux-design-senior",
+    "profile_key": "ui-ux-design:senior",
+    "source_posting_ids": [
+      "sltech-2026-0044"
+    ]
+  },
+  {
+    "job_id": "role-real-sl-tech-2026-08-23-v1-web-development-mid",
+    "profile_key": "web-development:mid",
+    "source_posting_ids": [
+      "sltech-2026-0047"
+    ]
+  },
+  {
+    "job_id": "role-real-sl-tech-2026-08-23-v1-workflow-automation-mid",
+    "profile_key": "workflow-automation:mid",
+    "source_posting_ids": [
+      "sltech-2026-0018"
+    ]
+  }
+]

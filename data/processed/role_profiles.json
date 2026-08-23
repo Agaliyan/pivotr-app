@@ -1,0 +1,944 @@
+[
+  {
+    "job_id": "role-real-sl-tech-2026-08-23-v1-backend-cpp-senior",
+    "profile_key": "backend-cpp:senior",
+    "job_title": "Senior Backend Engineer - C++",
+    "employer": "Employer-neutral market profile",
+    "industry_sector": "Sri Lankan technology market",
+    "role_family": "Software Engineering",
+    "specialization": "backend-cpp",
+    "seniority": "senior",
+    "required_skills": [
+      "C++",
+      "Linux",
+      "CI/CD"
+    ],
+    "supporting_skills": [],
+    "raw_description": "Senior Backend Engineer - C++ employer-neutral role profile for the Sri Lankan technology market. Core skills: C++, Linux, CI/CD. Grounded in 1 verified public posting.",
+    "source_count": 1,
+    "source_posting_ids": [
+      "sltech-2026-0014"
+    ],
+    "dataset_version": "real-sl-tech-2026-08-23-v1",
+    "is_active": true,
+    "is_synthetic": false
+  },
+  {
+    "job_id": "role-real-sl-tech-2026-08-23-v1-backend-python-senior",
+    "profile_key": "backend-python:senior",
+    "job_title": "Senior Backend Engineer - Python",
+    "employer": "Employer-neutral market profile",
+    "industry_sector": "Sri Lankan technology market",
+    "role_family": "Software Engineering",
+    "specialization": "backend-python",
+    "seniority": "senior",
+    "required_skills": [
+      "Python",
+      "OOP",
+      "GitHub Actions",
+      "CI/CD",
+      "Linux"
+    ],
+    "supporting_skills": [
+      "C++"
+    ],
+    "raw_description": "Senior Backend Engineer - Python employer-neutral role profile for the Sri Lankan technology market. Core skills: Python, OOP, GitHub Actions, CI/CD, Linux. Supporting skills: C++. Grounded in 1 verified public posting.",
+    "source_count": 1,
+    "source_posting_ids": [
+      "sltech-2026-0015"
+    ],
+    "dataset_version": "real-sl-tech-2026-08-23-v1",
+    "is_active": true,
+    "is_synthetic": false
+  },
+  {
+    "job_id": "role-real-sl-tech-2026-08-23-v1-business-analysis-mid",
+    "profile_key": "business-analysis:mid",
+    "job_title": "Business Analyst",
+    "employer": "Employer-neutral market profile",
+    "industry_sector": "Sri Lankan technology market",
+    "role_family": "Business Analysis and Product",
+    "specialization": "business-analysis",
+    "seniority": "mid",
+    "required_skills": [
+      "Business Analysis",
+      "Requirements Gathering"
+    ],
+    "supporting_skills": [
+      "Odoo",
+      "Systems Integration",
+      "UAT"
+    ],
+    "raw_description": "Business Analyst employer-neutral role profile for the Sri Lankan technology market. Core skills: Business Analysis, Requirements Gathering. Supporting skills: Odoo, Systems Integration, UAT. Grounded in 2 verified public postings.",
+    "source_count": 2,
+    "source_posting_ids": [
+      "sltech-2026-0043",
+      "sltech-2026-0052"
+    ],
+    "dataset_version": "real-sl-tech-2026-08-23-v1",
+    "is_active": true,
+    "is_synthetic": false
+  },
+  {
+    "job_id": "role-real-sl-tech-2026-08-23-v1-business-analysis-senior",
+    "profile_key": "business-analysis:senior",
+    "job_title": "Senior Business Analyst",
+    "employer": "Employer-neutral market profile",
+    "industry_sector": "Sri Lankan technology market",
+    "role_family": "Business Analysis and Product",
+    "specialization": "business-analysis",
+    "seniority": "senior",
+    "required_skills": [
+      "Business Analysis",
+      "Requirements Gathering",
+      "FRD",
+      "Wireframing",
+      "UAT"
+    ],
+    "supporting_skills": [
+      "Jira",
+      "Confluence",
+      "Figma"
+    ],
+    "raw_description": "Senior Business Analyst employer-neutral role profile for the Sri Lankan technology market. Core skills: Business Analysis, Requirements Gathering, FRD, Wireframing, UAT. Supporting skills: Jira, Confluence, Figma. Grounded in 1 verified public posting.",
+    "source_count": 1,
+    "source_posting_ids": [
+      "sltech-2026-0007"
+    ],
+    "dataset_version": "real-sl-tech-2026-08-23-v1",
+    "is_active": true,
+    "is_synthetic": false
+  },
+  {
+    "job_id": "role-real-sl-tech-2026-08-23-v1-commerce-web-development-mid",
+    "profile_key": "commerce-web-development:mid",
+    "job_title": "Commerce Web Developer",
+    "employer": "Employer-neutral market profile",
+    "industry_sector": "Sri Lankan technology market",
+    "role_family": "Software Engineering",
+    "specialization": "commerce-web-development",
+    "seniority": "mid",
+    "required_skills": [
+      "Shopify",
+      "API Integration",
+      "WordPress",
+      "PHP",
+      "HTML/CSS"
+    ],
+    "supporting_skills": [
+      "JavaScript",
+      "Git",
+      "React",
+      "Vue"
+    ],
+    "raw_description": "Commerce Web Developer employer-neutral role profile for the Sri Lankan technology market. Core skills: Shopify, API Integration, WordPress, PHP, HTML/CSS. Supporting skills: JavaScript, Git, React, Vue. Grounded in 1 verified public posting.",
+    "source_count": 1,
+    "source_posting_ids": [
+      "sltech-2026-0045"
+    ],
+    "dataset_version": "real-sl-tech-2026-08-23-v1",
+    "is_active": true,
+    "is_synthetic": false
+  },
+  {
+    "job_id": "role-real-sl-tech-2026-08-23-v1-cybersecurity-senior",
+    "profile_key": "cybersecurity:senior",
+    "job_title": "Senior Security Engineer",
+    "employer": "Employer-neutral market profile",
+    "industry_sector": "Sri Lankan technology market",
+    "role_family": "Cybersecurity",
+    "specialization": "cybersecurity",
+    "seniority": "senior",
+    "required_skills": [
+      "Cloud Security"
+    ],
+    "supporting_skills": [
+      "Security Monitoring",
+      "IAM",
+      "Incident Response",
+      "Networking",
+      "SIEM",
+      "EDR/XDR",
+      "SOAR"
+    ],
+    "raw_description": "Senior Security Engineer employer-neutral role profile for the Sri Lankan technology market. Core skills: Cloud Security. Supporting skills: Security Monitoring, IAM, Incident Response, Networking, SIEM, EDR/XDR, SOAR. Grounded in 2 verified public postings.",
+    "source_count": 2,
+    "source_posting_ids": [
+      "sltech-2026-0003",
+      "sltech-2026-0022"
+    ],
+    "dataset_version": "real-sl-tech-2026-08-23-v1",
+    "is_active": true,
+    "is_synthetic": false
+  },
+  {
+    "job_id": "role-real-sl-tech-2026-08-23-v1-data-engineering-mid",
+    "profile_key": "data-engineering:mid",
+    "job_title": "Data Engineer",
+    "employer": "Employer-neutral market profile",
+    "industry_sector": "Sri Lankan technology market",
+    "role_family": "Data and AI",
+    "specialization": "data-engineering",
+    "seniority": "mid",
+    "required_skills": [
+      "ETL",
+      "Hadoop",
+      "Spark",
+      "Kafka",
+      "NiFi"
+    ],
+    "supporting_skills": [
+      "Python",
+      "FastAPI",
+      "Spring Boot",
+      "IAM",
+      "Airflow",
+      "dbt",
+      "Docker"
+    ],
+    "raw_description": "Data Engineer employer-neutral role profile for the Sri Lankan technology market. Core skills: ETL, Hadoop, Spark, Kafka, NiFi. Supporting skills: Python, FastAPI, Spring Boot, IAM, Airflow, dbt, Docker. Grounded in 1 verified public posting.",
+    "source_count": 1,
+    "source_posting_ids": [
+      "sltech-2026-0036"
+    ],
+    "dataset_version": "real-sl-tech-2026-08-23-v1",
+    "is_active": true,
+    "is_synthetic": false
+  },
+  {
+    "job_id": "role-real-sl-tech-2026-08-23-v1-data-engineering-senior",
+    "profile_key": "data-engineering:senior",
+    "job_title": "Senior Data Engineer",
+    "employer": "Employer-neutral market profile",
+    "industry_sector": "Sri Lankan technology market",
+    "role_family": "Data and AI",
+    "specialization": "data-engineering",
+    "seniority": "senior",
+    "required_skills": [
+      "ETL",
+      "SQL"
+    ],
+    "supporting_skills": [
+      "AWS",
+      "Azure",
+      "Linux",
+      "Python",
+      "Kafka",
+      "Machine Learning"
+    ],
+    "raw_description": "Senior Data Engineer employer-neutral role profile for the Sri Lankan technology market. Core skills: ETL, SQL. Supporting skills: AWS, Azure, Linux, Python, Kafka, Machine Learning. Grounded in 2 verified public postings.",
+    "source_count": 2,
+    "source_posting_ids": [
+      "sltech-2026-0009",
+      "sltech-2026-0010"
+    ],
+    "dataset_version": "real-sl-tech-2026-08-23-v1",
+    "is_active": true,
+    "is_synthetic": false
+  },
+  {
+    "job_id": "role-real-sl-tech-2026-08-23-v1-devops-sre-mid",
+    "profile_key": "devops-sre:mid",
+    "job_title": "DevOps and Reliability Engineer",
+    "employer": "Employer-neutral market profile",
+    "industry_sector": "Sri Lankan technology market",
+    "role_family": "Cloud and Infrastructure",
+    "specialization": "devops-sre",
+    "seniority": "mid",
+    "required_skills": [
+      "CI/CD",
+      "Kubernetes",
+      "Bash",
+      "Docker"
+    ],
+    "supporting_skills": [
+      "AWS",
+      "Azure DevOps",
+      "Cloud Security",
+      "CloudFormation",
+      ".NET",
+      "Systems Integration",
+      "Terraform"
+    ],
+    "raw_description": "DevOps and Reliability Engineer employer-neutral role profile for the Sri Lankan technology market. Core skills: CI/CD, Kubernetes, Bash, Docker. Supporting skills: AWS, Azure DevOps, Cloud Security, CloudFormation, .NET, Systems Integration, Terraform. Grounded in 3 verified public postings.",
+    "source_count": 3,
+    "source_posting_ids": [
+      "sltech-2026-0028",
+      "sltech-2026-0034",
+      "sltech-2026-0038"
+    ],
+    "dataset_version": "real-sl-tech-2026-08-23-v1",
+    "is_active": true,
+    "is_synthetic": false
+  },
+  {
+    "job_id": "role-real-sl-tech-2026-08-23-v1-devops-sre-senior",
+    "profile_key": "devops-sre:senior",
+    "job_title": "Senior DevOps and Reliability Engineer",
+    "employer": "Employer-neutral market profile",
+    "industry_sector": "Sri Lankan technology market",
+    "role_family": "Cloud and Infrastructure",
+    "specialization": "devops-sre",
+    "seniority": "senior",
+    "required_skills": [
+      "Kubernetes",
+      "Python",
+      "Terraform",
+      "Incident Response"
+    ],
+    "supporting_skills": [
+      "Azure",
+      "AWS",
+      "GCP",
+      "PostgreSQL",
+      "Datadog",
+      "Git",
+      "Azure DevOps"
+    ],
+    "raw_description": "Senior DevOps and Reliability Engineer employer-neutral role profile for the Sri Lankan technology market. Core skills: Kubernetes, Python, Terraform, Incident Response. Supporting skills: Azure, AWS, GCP, PostgreSQL, Datadog, Git, Azure DevOps. Grounded in 2 verified public postings.",
+    "source_count": 2,
+    "source_posting_ids": [
+      "sltech-2026-0011",
+      "sltech-2026-0013"
+    ],
+    "dataset_version": "real-sl-tech-2026-08-23-v1",
+    "is_active": true,
+    "is_synthetic": false
+  },
+  {
+    "job_id": "role-real-sl-tech-2026-08-23-v1-frontend-web-mid",
+    "profile_key": "frontend-web:mid",
+    "job_title": "Frontend Engineer",
+    "employer": "Employer-neutral market profile",
+    "industry_sector": "Sri Lankan technology market",
+    "role_family": "Software Engineering",
+    "specialization": "frontend-web",
+    "seniority": "mid",
+    "required_skills": [
+      "WordPress",
+      "HTML/CSS",
+      "Adobe Photoshop",
+      "Adobe Illustrator",
+      "UI/UX Design"
+    ],
+    "supporting_skills": [
+      "PHP",
+      "MySQL",
+      "OOP"
+    ],
+    "raw_description": "Frontend Engineer employer-neutral role profile for the Sri Lankan technology market. Core skills: WordPress, HTML/CSS, Adobe Photoshop, Adobe Illustrator, UI/UX Design. Supporting skills: PHP, MySQL, OOP. Grounded in 1 verified public posting.",
+    "source_count": 1,
+    "source_posting_ids": [
+      "sltech-2026-0042"
+    ],
+    "dataset_version": "real-sl-tech-2026-08-23-v1",
+    "is_active": true,
+    "is_synthetic": false
+  },
+  {
+    "job_id": "role-real-sl-tech-2026-08-23-v1-full-stack-dotnet-mid",
+    "profile_key": "full-stack-dotnet:mid",
+    "job_title": "Full-Stack Engineer - .NET",
+    "employer": "Employer-neutral market profile",
+    "industry_sector": "Sri Lankan technology market",
+    "role_family": "Software Engineering",
+    "specialization": "full-stack-dotnet",
+    "seniority": "mid",
+    "required_skills": [
+      ".NET",
+      "C#",
+      "REST APIs",
+      "SQL",
+      "Angular"
+    ],
+    "supporting_skills": [
+      "TypeScript",
+      "JavaScript",
+      "HTML/CSS",
+      "Git",
+      "Azure DevOps",
+      "Azure",
+      "AWS"
+    ],
+    "raw_description": "Full-Stack Engineer - .NET employer-neutral role profile for the Sri Lankan technology market. Core skills: .NET, C#, REST APIs, SQL, Angular. Supporting skills: TypeScript, JavaScript, HTML/CSS, Git, Azure DevOps, Azure, AWS. Grounded in 1 verified public posting.",
+    "source_count": 1,
+    "source_posting_ids": [
+      "sltech-2026-0039"
+    ],
+    "dataset_version": "real-sl-tech-2026-08-23-v1",
+    "is_active": true,
+    "is_synthetic": false
+  },
+  {
+    "job_id": "role-real-sl-tech-2026-08-23-v1-full-stack-java-mid",
+    "profile_key": "full-stack-java:mid",
+    "job_title": "Full-Stack Engineer - Java",
+    "employer": "Employer-neutral market profile",
+    "industry_sector": "Sri Lankan technology market",
+    "role_family": "Software Engineering",
+    "specialization": "full-stack-java",
+    "seniority": "mid",
+    "required_skills": [
+      "Java",
+      "Spring Boot",
+      "Angular",
+      "React",
+      "REST APIs"
+    ],
+    "supporting_skills": [
+      "Microservices",
+      "MySQL",
+      "PostgreSQL",
+      "OOP",
+      "Git",
+      "Azure DevOps",
+      "Azure"
+    ],
+    "raw_description": "Full-Stack Engineer - Java employer-neutral role profile for the Sri Lankan technology market. Core skills: Java, Spring Boot, Angular, React, REST APIs. Supporting skills: Microservices, MySQL, PostgreSQL, OOP, Git, Azure DevOps, Azure. Grounded in 1 verified public posting.",
+    "source_count": 1,
+    "source_posting_ids": [
+      "sltech-2026-0033"
+    ],
+    "dataset_version": "real-sl-tech-2026-08-23-v1",
+    "is_active": true,
+    "is_synthetic": false
+  },
+  {
+    "job_id": "role-real-sl-tech-2026-08-23-v1-full-stack-web-mid",
+    "profile_key": "full-stack-web:mid",
+    "job_title": "Full-Stack Web Engineer",
+    "employer": "Employer-neutral market profile",
+    "industry_sector": "Sri Lankan technology market",
+    "role_family": "Software Engineering",
+    "specialization": "full-stack-web",
+    "seniority": "mid",
+    "required_skills": [
+      "Laravel",
+      "PHP",
+      "Node.js",
+      "REST APIs",
+      "MySQL"
+    ],
+    "supporting_skills": [
+      "HTML/CSS",
+      "JavaScript",
+      "React",
+      "Next.js",
+      "Angular",
+      "OOP",
+      "Agile"
+    ],
+    "raw_description": "Full-Stack Web Engineer employer-neutral role profile for the Sri Lankan technology market. Core skills: Laravel, PHP, Node.js, REST APIs, MySQL. Supporting skills: HTML/CSS, JavaScript, React, Next.js, Angular, OOP, Agile. Grounded in 1 verified public posting.",
+    "source_count": 1,
+    "source_posting_ids": [
+      "sltech-2026-0037"
+    ],
+    "dataset_version": "real-sl-tech-2026-08-23-v1",
+    "is_active": true,
+    "is_synthetic": false
+  },
+  {
+    "job_id": "role-real-sl-tech-2026-08-23-v1-general-software-engineering-intern",
+    "profile_key": "general-software-engineering:intern",
+    "job_title": "Intern Software Engineer",
+    "employer": "Employer-neutral market profile",
+    "industry_sector": "Sri Lankan technology market",
+    "role_family": "Software Engineering",
+    "specialization": "general-software-engineering",
+    "seniority": "intern",
+    "required_skills": [
+      "React"
+    ],
+    "supporting_skills": [
+      "Ruby",
+      "Java",
+      "Python",
+      "JavaScript",
+      "Node.js",
+      "Software Testing",
+      "TypeScript"
+    ],
+    "raw_description": "Intern Software Engineer employer-neutral role profile for the Sri Lankan technology market. Core skills: React. Supporting skills: Ruby, Java, Python, JavaScript, Node.js, Software Testing, TypeScript. Grounded in 2 verified public postings.",
+    "source_count": 2,
+    "source_posting_ids": [
+      "sltech-2026-0004",
+      "sltech-2026-0050"
+    ],
+    "dataset_version": "real-sl-tech-2026-08-23-v1",
+    "is_active": true,
+    "is_synthetic": false
+  },
+  {
+    "job_id": "role-real-sl-tech-2026-08-23-v1-general-software-engineering-mid",
+    "profile_key": "general-software-engineering:mid",
+    "job_title": "Software Engineer",
+    "employer": "Employer-neutral market profile",
+    "industry_sector": "Sri Lankan technology market",
+    "role_family": "Software Engineering",
+    "specialization": "general-software-engineering",
+    "seniority": "mid",
+    "required_skills": [
+      "Java",
+      "C#"
+    ],
+    "supporting_skills": [
+      "OOP",
+      "C++",
+      "REST APIs",
+      "Angular",
+      "JavaScript",
+      "Microservices",
+      "Ruby"
+    ],
+    "raw_description": "Software Engineer employer-neutral role profile for the Sri Lankan technology market. Core skills: Java, C#. Supporting skills: OOP, C++, REST APIs, Angular, JavaScript, Microservices, Ruby. Grounded in 4 verified public postings.",
+    "source_count": 4,
+    "source_posting_ids": [
+      "sltech-2026-0002",
+      "sltech-2026-0019",
+      "sltech-2026-0021",
+      "sltech-2026-0030"
+    ],
+    "dataset_version": "real-sl-tech-2026-08-23-v1",
+    "is_active": true,
+    "is_synthetic": false
+  },
+  {
+    "job_id": "role-real-sl-tech-2026-08-23-v1-general-software-engineering-senior",
+    "profile_key": "general-software-engineering:senior",
+    "job_title": "Senior Software Engineer",
+    "employer": "Employer-neutral market profile",
+    "industry_sector": "Sri Lankan technology market",
+    "role_family": "Software Engineering",
+    "specialization": "general-software-engineering",
+    "seniority": "senior",
+    "required_skills": [
+      "React",
+      "C#",
+      "Git",
+      "Docker"
+    ],
+    "supporting_skills": [
+      "Java",
+      "Python",
+      "Next.js",
+      "C++",
+      "NestJS",
+      "Automated Testing",
+      "OOP"
+    ],
+    "raw_description": "Senior Software Engineer employer-neutral role profile for the Sri Lankan technology market. Core skills: React, C#, Git, Docker. Supporting skills: Java, Python, Next.js, C++, NestJS, Automated Testing, OOP. Grounded in 3 verified public postings.",
+    "source_count": 3,
+    "source_posting_ids": [
+      "sltech-2026-0012",
+      "sltech-2026-0020",
+      "sltech-2026-0031"
+    ],
+    "dataset_version": "real-sl-tech-2026-08-23-v1",
+    "is_active": true,
+    "is_synthetic": false
+  },
+  {
+    "job_id": "role-real-sl-tech-2026-08-23-v1-geospatial-software-senior",
+    "profile_key": "geospatial-software:senior",
+    "job_title": "Senior Geospatial Software Engineer",
+    "employer": "Employer-neutral market profile",
+    "industry_sector": "Sri Lankan technology market",
+    "role_family": "Software Engineering",
+    "specialization": "geospatial-software",
+    "seniority": "senior",
+    "required_skills": [
+      "Geospatial Software Engineering"
+    ],
+    "supporting_skills": [],
+    "raw_description": "Senior Geospatial Software Engineer employer-neutral role profile for the Sri Lankan technology market. Core skills: Geospatial Software Engineering. Grounded in 1 verified public posting.",
+    "source_count": 1,
+    "source_posting_ids": [
+      "sltech-2026-0017"
+    ],
+    "dataset_version": "real-sl-tech-2026-08-23-v1",
+    "is_active": true,
+    "is_synthetic": false
+  },
+  {
+    "job_id": "role-real-sl-tech-2026-08-23-v1-implementation-consulting-trainee",
+    "profile_key": "implementation-consulting:trainee",
+    "job_title": "Trainee Implementation Consultant",
+    "employer": "Employer-neutral market profile",
+    "industry_sector": "Sri Lankan technology market",
+    "role_family": "Implementation and Support",
+    "specialization": "implementation-consulting",
+    "seniority": "trainee",
+    "required_skills": [
+      "ERP",
+      "Business Analysis",
+      "Requirements Gathering",
+      "Microsoft Excel",
+      "UAT"
+    ],
+    "supporting_skills": [
+      "Technical Support"
+    ],
+    "raw_description": "Trainee Implementation Consultant employer-neutral role profile for the Sri Lankan technology market. Core skills: ERP, Business Analysis, Requirements Gathering, Microsoft Excel, UAT. Supporting skills: Technical Support. Grounded in 1 verified public posting.",
+    "source_count": 1,
+    "source_posting_ids": [
+      "sltech-2026-0054"
+    ],
+    "dataset_version": "real-sl-tech-2026-08-23-v1",
+    "is_active": true,
+    "is_synthetic": false
+  },
+  {
+    "job_id": "role-real-sl-tech-2026-08-23-v1-machine-learning-mid",
+    "profile_key": "machine-learning:mid",
+    "job_title": "Machine Learning Engineer",
+    "employer": "Employer-neutral market profile",
+    "industry_sector": "Sri Lankan technology market",
+    "role_family": "Data and AI",
+    "specialization": "machine-learning",
+    "seniority": "mid",
+    "required_skills": [
+      "Python",
+      "TensorFlow",
+      "PyTorch",
+      "Keras",
+      "AWS"
+    ],
+    "supporting_skills": [
+      "Azure",
+      "LangChain",
+      "MLflow",
+      "Kubernetes",
+      "Docker",
+      "Airflow",
+      "Prometheus"
+    ],
+    "raw_description": "Machine Learning Engineer employer-neutral role profile for the Sri Lankan technology market. Core skills: Python, TensorFlow, PyTorch, Keras, AWS. Supporting skills: Azure, LangChain, MLflow, Kubernetes, Docker, Airflow, Prometheus. Grounded in 1 verified public posting.",
+    "source_count": 1,
+    "source_posting_ids": [
+      "sltech-2026-0001"
+    ],
+    "dataset_version": "real-sl-tech-2026-08-23-v1",
+    "is_active": true,
+    "is_synthetic": false
+  },
+  {
+    "job_id": "role-real-sl-tech-2026-08-23-v1-mobile-flutter-mid",
+    "profile_key": "mobile-flutter:mid",
+    "job_title": "Mobile Engineer - Flutter",
+    "employer": "Employer-neutral market profile",
+    "industry_sector": "Sri Lankan technology market",
+    "role_family": "Software Engineering",
+    "specialization": "mobile-flutter",
+    "seniority": "mid",
+    "required_skills": [
+      "Flutter",
+      "Dart",
+      "Riverpod",
+      "REST APIs"
+    ],
+    "supporting_skills": [],
+    "raw_description": "Mobile Engineer - Flutter employer-neutral role profile for the Sri Lankan technology market. Core skills: Flutter, Dart, Riverpod, REST APIs. Grounded in 1 verified public posting.",
+    "source_count": 1,
+    "source_posting_ids": [
+      "sltech-2026-0005"
+    ],
+    "dataset_version": "real-sl-tech-2026-08-23-v1",
+    "is_active": true,
+    "is_synthetic": false
+  },
+  {
+    "job_id": "role-real-sl-tech-2026-08-23-v1-mobile-ios-mid",
+    "profile_key": "mobile-ios:mid",
+    "job_title": "Mobile Engineer - iOS",
+    "employer": "Employer-neutral market profile",
+    "industry_sector": "Sri Lankan technology market",
+    "role_family": "Software Engineering",
+    "specialization": "mobile-ios",
+    "seniority": "mid",
+    "required_skills": [
+      "UIKit",
+      "Swift",
+      "REST APIs",
+      "Git",
+      "Firebase"
+    ],
+    "supporting_skills": [
+      "SwiftUI"
+    ],
+    "raw_description": "Mobile Engineer - iOS employer-neutral role profile for the Sri Lankan technology market. Core skills: UIKit, Swift, REST APIs, Git, Firebase. Supporting skills: SwiftUI. Grounded in 1 verified public posting.",
+    "source_count": 1,
+    "source_posting_ids": [
+      "sltech-2026-0032"
+    ],
+    "dataset_version": "real-sl-tech-2026-08-23-v1",
+    "is_active": true,
+    "is_synthetic": false
+  },
+  {
+    "job_id": "role-real-sl-tech-2026-08-23-v1-mobile-react-native-mid",
+    "profile_key": "mobile-react-native:mid",
+    "job_title": "Mobile Engineer - React Native",
+    "employer": "Employer-neutral market profile",
+    "industry_sector": "Sri Lankan technology market",
+    "role_family": "Software Engineering",
+    "specialization": "mobile-react-native",
+    "seniority": "mid",
+    "required_skills": [
+      "React Native",
+      "JavaScript",
+      "TypeScript",
+      "REST APIs",
+      "GraphQL"
+    ],
+    "supporting_skills": [
+      "UI/UX Design",
+      "Git",
+      "CI/CD",
+      "GitHub Actions"
+    ],
+    "raw_description": "Mobile Engineer - React Native employer-neutral role profile for the Sri Lankan technology market. Core skills: React Native, JavaScript, TypeScript, REST APIs, GraphQL. Supporting skills: UI/UX Design, Git, CI/CD, GitHub Actions. Grounded in 1 verified public posting.",
+    "source_count": 1,
+    "source_posting_ids": [
+      "sltech-2026-0046"
+    ],
+    "dataset_version": "real-sl-tech-2026-08-23-v1",
+    "is_active": true,
+    "is_synthetic": false
+  },
+  {
+    "job_id": "role-real-sl-tech-2026-08-23-v1-quality-assurance-intern",
+    "profile_key": "quality-assurance:intern",
+    "job_title": "Intern Quality Assurance Engineer",
+    "employer": "Employer-neutral market profile",
+    "industry_sector": "Sri Lankan technology market",
+    "role_family": "Quality Assurance",
+    "specialization": "quality-assurance",
+    "seniority": "intern",
+    "required_skills": [
+      "Manual Testing",
+      "Regression Testing"
+    ],
+    "supporting_skills": [
+      "Software Testing",
+      "API Testing",
+      "JavaScript",
+      "TypeScript",
+      "Python",
+      "Ruby",
+      "Cypress"
+    ],
+    "raw_description": "Intern Quality Assurance Engineer employer-neutral role profile for the Sri Lankan technology market. Core skills: Manual Testing, Regression Testing. Supporting skills: Software Testing, API Testing, JavaScript, TypeScript, Python, Ruby, Cypress. Grounded in 2 verified public postings.",
+    "source_count": 2,
+    "source_posting_ids": [
+      "sltech-2026-0006",
+      "sltech-2026-0051"
+    ],
+    "dataset_version": "real-sl-tech-2026-08-23-v1",
+    "is_active": true,
+    "is_synthetic": false
+  },
+  {
+    "job_id": "role-real-sl-tech-2026-08-23-v1-quality-assurance-mid",
+    "profile_key": "quality-assurance:mid",
+    "job_title": "Quality Assurance Engineer",
+    "employer": "Employer-neutral market profile",
+    "industry_sector": "Sri Lankan technology market",
+    "role_family": "Quality Assurance",
+    "specialization": "quality-assurance",
+    "seniority": "mid",
+    "required_skills": [
+      "Manual Testing",
+      "Automated Testing",
+      "API Testing",
+      "Jira",
+      "Regression Testing"
+    ],
+    "supporting_skills": [
+      "Linux",
+      "AWS",
+      "Networking",
+      "Selenium",
+      "Postman",
+      "Cypress",
+      "HTML/CSS"
+    ],
+    "raw_description": "Quality Assurance Engineer employer-neutral role profile for the Sri Lankan technology market. Core skills: Manual Testing, Automated Testing, API Testing, Jira, Regression Testing. Supporting skills: Linux, AWS, Networking, Selenium, Postman, Cypress, HTML/CSS. Grounded in 2 verified public postings.",
+    "source_count": 2,
+    "source_posting_ids": [
+      "sltech-2026-0041",
+      "sltech-2026-0048"
+    ],
+    "dataset_version": "real-sl-tech-2026-08-23-v1",
+    "is_active": true,
+    "is_synthetic": false
+  },
+  {
+    "job_id": "role-real-sl-tech-2026-08-23-v1-technical-support-junior",
+    "profile_key": "technical-support:junior",
+    "job_title": "Associate Systems Support Engineer",
+    "employer": "Employer-neutral market profile",
+    "industry_sector": "Sri Lankan technology market",
+    "role_family": "Implementation and Support",
+    "specialization": "technical-support",
+    "seniority": "junior",
+    "required_skills": [
+      "Technical Support",
+      "Troubleshooting",
+      "Systems Administration",
+      "Networking"
+    ],
+    "supporting_skills": [],
+    "raw_description": "Associate Systems Support Engineer employer-neutral role profile for the Sri Lankan technology market. Core skills: Technical Support, Troubleshooting, Systems Administration, Networking. Grounded in 1 verified public posting.",
+    "source_count": 1,
+    "source_posting_ids": [
+      "sltech-2026-0053"
+    ],
+    "dataset_version": "real-sl-tech-2026-08-23-v1",
+    "is_active": true,
+    "is_synthetic": false
+  },
+  {
+    "job_id": "role-real-sl-tech-2026-08-23-v1-technical-support-mid",
+    "profile_key": "technical-support:mid",
+    "job_title": "Systems Support Engineer",
+    "employer": "Employer-neutral market profile",
+    "industry_sector": "Sri Lankan technology market",
+    "role_family": "Implementation and Support",
+    "specialization": "technical-support",
+    "seniority": "mid",
+    "required_skills": [
+      "Networking",
+      "IAM"
+    ],
+    "supporting_skills": [],
+    "raw_description": "Systems Support Engineer employer-neutral role profile for the Sri Lankan technology market. Core skills: Networking, IAM. Grounded in 1 verified public posting.",
+    "source_count": 1,
+    "source_posting_ids": [
+      "sltech-2026-0008"
+    ],
+    "dataset_version": "real-sl-tech-2026-08-23-v1",
+    "is_active": true,
+    "is_synthetic": false
+  },
+  {
+    "job_id": "role-real-sl-tech-2026-08-23-v1-ui-ux-design-mid",
+    "profile_key": "ui-ux-design:mid",
+    "job_title": "UI/UX Designer",
+    "employer": "Employer-neutral market profile",
+    "industry_sector": "Sri Lankan technology market",
+    "role_family": "Design",
+    "specialization": "ui-ux-design",
+    "seniority": "mid",
+    "required_skills": [
+      "UI/UX Design",
+      "Figma",
+      "Prototyping",
+      "Wireframing",
+      "User Research"
+    ],
+    "supporting_skills": [
+      "Adobe XD",
+      "Adobe Photoshop",
+      "HTML/CSS",
+      "Adobe Illustrator",
+      "Agile",
+      "Git",
+      "Jira"
+    ],
+    "raw_description": "UI/UX Designer employer-neutral role profile for the Sri Lankan technology market. Core skills: UI/UX Design, Figma, Prototyping, Wireframing, User Research. Supporting skills: Adobe XD, Adobe Photoshop, HTML/CSS, Adobe Illustrator, Agile, Git, Jira. Grounded in 2 verified public postings.",
+    "source_count": 2,
+    "source_posting_ids": [
+      "sltech-2026-0040",
+      "sltech-2026-0049"
+    ],
+    "dataset_version": "real-sl-tech-2026-08-23-v1",
+    "is_active": true,
+    "is_synthetic": false
+  },
+  {
+    "job_id": "role-real-sl-tech-2026-08-23-v1-ui-ux-design-senior",
+    "profile_key": "ui-ux-design:senior",
+    "job_title": "Senior UI/UX Designer",
+    "employer": "Employer-neutral market profile",
+    "industry_sector": "Sri Lankan technology market",
+    "role_family": "Design",
+    "specialization": "ui-ux-design",
+    "seniority": "senior",
+    "required_skills": [
+      "Adobe Photoshop",
+      "Adobe Illustrator",
+      "WordPress",
+      "Shopify",
+      "UI/UX Design"
+    ],
+    "supporting_skills": [
+      "Figma"
+    ],
+    "raw_description": "Senior UI/UX Designer employer-neutral role profile for the Sri Lankan technology market. Core skills: Adobe Photoshop, Adobe Illustrator, WordPress, Shopify, UI/UX Design. Supporting skills: Figma. Grounded in 1 verified public posting.",
+    "source_count": 1,
+    "source_posting_ids": [
+      "sltech-2026-0044"
+    ],
+    "dataset_version": "real-sl-tech-2026-08-23-v1",
+    "is_active": true,
+    "is_synthetic": false
+  },
+  {
+    "job_id": "role-real-sl-tech-2026-08-23-v1-web-development-mid",
+    "profile_key": "web-development:mid",
+    "job_title": "Web Developer",
+    "employer": "Employer-neutral market profile",
+    "industry_sector": "Sri Lankan technology market",
+    "role_family": "Software Engineering",
+    "specialization": "web-development",
+    "seniority": "mid",
+    "required_skills": [
+      "HTML/CSS",
+      "JavaScript",
+      "React",
+      "Next.js",
+      "Vue"
+    ],
+    "supporting_skills": [
+      "Figma",
+      "UI/UX Design",
+      "Node.js",
+      "PHP",
+      "REST APIs",
+      "MySQL",
+      "MongoDB"
+    ],
+    "raw_description": "Web Developer employer-neutral role profile for the Sri Lankan technology market. Core skills: HTML/CSS, JavaScript, React, Next.js, Vue. Supporting skills: Figma, UI/UX Design, Node.js, PHP, REST APIs, MySQL, MongoDB. Grounded in 1 verified public posting.",
+    "source_count": 1,
+    "source_posting_ids": [
+      "sltech-2026-0047"
+    ],
+    "dataset_version": "real-sl-tech-2026-08-23-v1",
+    "is_active": true,
+    "is_synthetic": false
+  },
+  {
+    "job_id": "role-real-sl-tech-2026-08-23-v1-workflow-automation-mid",
+    "profile_key": "workflow-automation:mid",
+    "job_title": "Workflow Automation Engineer",
+    "employer": "Employer-neutral market profile",
+    "industry_sector": "Sri Lankan technology market",
+    "role_family": "Software Engineering",
+    "specialization": "workflow-automation",
+    "seniority": "mid",
+    "required_skills": [
+      "REST APIs",
+      "Workflow Automation",
+      "AI-assisted Workflows"
+    ],
+    "supporting_skills": [],
+    "raw_description": "Workflow Automation Engineer employer-neutral role profile for the Sri Lankan technology market. Core skills: REST APIs, Workflow Automation, AI-assisted Workflows. Grounded in 1 verified public posting.",
+    "source_count": 1,
+    "source_posting_ids": [
+      "sltech-2026-0018"
+    ],
+    "dataset_version": "real-sl-tech-2026-08-23-v1",
+    "is_active": true,
+    "is_synthetic": false
+  }
+]

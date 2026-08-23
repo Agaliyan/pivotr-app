@@ -2,9 +2,14 @@ import Groq from "groq-sdk";
 import { convertToReactFlow } from "@/lib/adapter";
 import type { RoadmapAnalysis } from "@/lib/adapter";
 import {
+  validateApprovedRoleEvidence,
+  type RoleEvidenceMapping,
+} from "@/lib/matching";
+import {
   findExactCoveredSkills,
   validateRoadmapResponse,
 } from "@/lib/roadmap";
+import { verifyAiAccess } from "@/lib/ai-access";
 
 export const runtime = "nodejs";
 
@@ -14,7 +19,15 @@ type SelectedRolePayload = {
   industry_sector?: unknown;
   required_skills?: unknown;
   raw_description?: unknown;
+  profile_key?: unknown;
+  role_family?: unknown;
+  specialization?: unknown;
+  seniority?: unknown;
+  supporting_skills?: unknown;
+  source_count?: unknown;
+  dataset_version?: unknown;
   matchPercentage?: unknown;
+  evidenceMappings?: unknown;
 };
 
 type SanitizedSelectedRole = {
@@ -23,7 +36,15 @@ type SanitizedSelectedRole = {
   industry_sector?: string;
   required_skills: string[];
   raw_description?: string;
+  profile_key?: string;
+  role_family?: string;
+  specialization?: string;
+  seniority?: string;
+  supporting_skills?: string[];
+  source_count?: number;
+  dataset_version?: string;
   matchPercentage?: number;
+  evidenceMappings: RoleEvidenceMapping[];
 };
 
 type GenerateRequestBody = {
@@ -98,41 +119,89 @@ function parseSelectedRole(value: unknown): SanitizedSelectedRole | null {
     return null;
   }
 
+  const requiredSkills = normalizeRequiredSkills(role.required_skills);
+  const requirementsByKey = new Map(
+    requiredSkills.map((skill) => [skill.toLowerCase(), skill]),
+  );
+  const evidenceMappings = Array.isArray(role.evidenceMappings)
+    ? role.evidenceMappings.flatMap((candidate) => {
+        if (!isRecord(candidate)) return [];
+
+        const userSkill = isNonEmptyString(candidate.userSkill)
+          ? candidate.userSkill.trim()
+          : null;
+        const sourceEvidence = isNonEmptyString(candidate.sourceEvidence)
+          ? candidate.sourceEvidence.trim()
+          : null;
+        const suppliedRequirement = isNonEmptyString(candidate.requiredSkill)
+          ? candidate.requiredSkill.trim()
+          : null;
+        const requiredSkill = suppliedRequirement
+          ? requirementsByKey.get(suppliedRequirement.toLowerCase())
+          : undefined;
+        const reasoning = isNonEmptyString(candidate.reasoning)
+          ? candidate.reasoning.trim()
+          : null;
+
+        return userSkill && sourceEvidence && requiredSkill && reasoning
+          ? [{ userSkill, sourceEvidence, requiredSkill, reasoning }]
+          : [];
+      })
+    : [];
+
   return {
     job_id: isNonEmptyString(role.job_id) ? role.job_id.trim() : undefined,
     job_title: role.job_title.trim(),
     industry_sector: isNonEmptyString(role.industry_sector)
       ? role.industry_sector.trim()
       : undefined,
-    required_skills: normalizeRequiredSkills(role.required_skills),
+    required_skills: requiredSkills,
     raw_description: isNonEmptyString(role.raw_description)
       ? role.raw_description.trim()
       : undefined,
+    profile_key: isNonEmptyString(role.profile_key) ? role.profile_key.trim() : undefined,
+    role_family: isNonEmptyString(role.role_family) ? role.role_family.trim() : undefined,
+    specialization: isNonEmptyString(role.specialization)
+      ? role.specialization.trim()
+      : undefined,
+    seniority: isNonEmptyString(role.seniority) ? role.seniority.trim() : undefined,
+    supporting_skills: normalizeStringArray(role.supporting_skills),
+    source_count:
+      typeof role.source_count === "number" && role.source_count > 0
+        ? Math.round(role.source_count)
+        : undefined,
+    dataset_version: isNonEmptyString(role.dataset_version)
+      ? role.dataset_version.trim()
+      : undefined,
     matchPercentage:
       typeof role.matchPercentage === "number" ? role.matchPercentage : undefined,
+    evidenceMappings,
   };
 }
 
 function buildPrompt(
   extractedSkills: string[],
   selectedRole: SanitizedSelectedRole,
+  approvedFoundations: RoleEvidenceMapping[],
 ) {
   return JSON.stringify({
     task:
-      "Every supplied required skill has already been determined missing. Create one concrete learning path for each of them.",
+      "Every supplied required skill has already been determined missing. Create one concrete milestone for each of them. Software assigns the approved transferable foundations.",
     inputs: {
       extractedSkills,
       targetRole: selectedRole.job_title,
       requiredSkillsToClassify: selectedRole.required_skills,
+      approvedFoundations: approvedFoundations.map((mapping) => ({
+        userSkill: mapping.userSkill,
+        requiredSkill: mapping.requiredSkill,
+        reasoning: mapping.reasoning,
+      })),
     },
     outputSchema: {
       coveredSkills: [],
       gapPaths: [
         {
           gapSkill: "exact requiredSkills value",
-          transferableSkill: "exact extractedSkills value or null",
-          reasoning:
-            "one sentence explaining the direct relationship, or null",
           milestoneTitle: "specific action and deliverable",
           milestoneDescription: "one concise, practical completion criterion",
         },
@@ -144,6 +213,7 @@ function buildPrompt(
 function buildMessages(
   extractedSkills: string[],
   selectedRole: SanitizedSelectedRole,
+  approvedFoundations: RoleEvidenceMapping[],
 ) {
   return [
     {
@@ -154,32 +224,26 @@ Rules:
 - Exact covered skills were removed before this request. Return coveredSkills as an empty array.
 - Put every supplied required skill into gapPaths exactly once.
 - Copy skill labels exactly from the supplied arrays. Never invent, rename, or omit skills.
-- A Basic, Beginner, Novice, or Introductory skill does not fully cover the corresponding unqualified role requirement. Keep the role skill as a gap and use the qualified skill as its transferable foundation.
-- Never make a self-mapping such as "Data Analysis" to missing "Data Analysis".
-- Only set transferableSkill when there is a direct domain relationship.
-- Treat a lower-level or adjacent technical skill as a useful foundation when it directly supports the first learning step, even though it does not cover the requirement.
-- Do not return null when a supplied skill is an obvious technical prerequisite or workflow foundation.
-- Choose the most specific directly related transferable skill for each gap.
-- Do not repeatedly reuse one broad skill when another supplied skill is a more specific direct foundation.
-- Client Communication may support Stakeholder Reporting.
-- Basic SQL may support Advanced SQL or a SQL-dependent analytics tool.
-- Figma may support Wireframing or Prototyping, while Visual Hierarchy may support Design Systems.
-- Introductory Python may support CI/CD Pipelines when scripting automation is the direct bridge.
-- Basic HTML/CSS may support a frontend framework, and Data Management may support ETL Pipelines or Data Warehousing.
-- Never map unrelated soft skills to Power BI, Python, React, or other technical tools.
-- Use null for transferableSkill and reasoning when no direct antecedent exists.
+- Do not classify or invent transferable relationships. Software will apply only approvedFoundations after your response.
 - Include milestoneTitle and milestoneDescription in every gapPaths item.
 - Milestone titles must name a concrete project, exercise, or deliverable. Never return only "Build <skill>", "Learn <skill>", "Study <skill>", or "Practice <skill>".
 - Do not mention employers, UI layout, React Flow, coordinates, or styling.`,
     },
     {
       role: "user" as const,
-      content: buildPrompt(extractedSkills, selectedRole),
+      content: buildPrompt(extractedSkills, selectedRole, approvedFoundations),
     },
   ];
 }
 
-function normalizeGeneratedRoadmap(value: unknown) {
+function canonicalKey(value: string) {
+  return value.toLowerCase().trim().replace(/\s+/g, " ");
+}
+
+function normalizeGeneratedRoadmap(
+  value: unknown,
+  approvedByRequirement: Map<string, RoleEvidenceMapping>,
+) {
   if (!isRecord(value) || !Array.isArray(value.gapPaths)) {
     return value;
   }
@@ -187,16 +251,28 @@ function normalizeGeneratedRoadmap(value: unknown) {
   return {
     ...value,
     gapPaths: value.gapPaths.map((candidate) => {
-      if (!isRecord(candidate) || isRecord(candidate.milestone)) {
+      if (!isRecord(candidate)) {
         return candidate;
       }
 
+      const gapSkill = isNonEmptyString(candidate.gapSkill)
+        ? candidate.gapSkill.trim()
+        : "";
+      const approvedMapping = approvedByRequirement.get(
+        canonicalKey(gapSkill),
+      );
+      const milestone = isRecord(candidate.milestone)
+        ? candidate.milestone
+        : {
+            title: candidate.milestoneTitle,
+            description: candidate.milestoneDescription,
+          };
+
       return {
         ...candidate,
-        milestone: {
-          title: candidate.milestoneTitle,
-          description: candidate.milestoneDescription,
-        },
+        transferableSkill: approvedMapping?.userSkill ?? null,
+        reasoning: approvedMapping?.reasoning ?? null,
+        milestone,
       };
     }),
   };
@@ -237,6 +313,9 @@ export async function POST(request: Request) {
     );
   }
 
+  const accessError = await verifyAiAccess();
+  if (accessError) return accessError;
+
   const exactCoveredSkills = findExactCoveredSkills(
     extractedSkills,
     selectedRole.required_skills,
@@ -251,6 +330,18 @@ export async function POST(request: Request) {
     ...selectedRole,
     required_skills: remainingRequiredSkills,
   };
+  let approvedByRequirement: Map<string, RoleEvidenceMapping>;
+
+  try {
+    approvedByRequirement = validateApprovedRoleEvidence(
+      selectedRole.evidenceMappings,
+      extractedSkills,
+      remainingRequiredSkills,
+      body.userBio.trim(),
+    );
+  } catch {
+    return jsonError("Selected role contains invalid evidence mappings.", 400);
+  }
 
   if (remainingRequiredSkills.length === 0) {
     const analysis: RoadmapAnalysis = {
@@ -283,7 +374,11 @@ export async function POST(request: Request) {
       response_format: { type: "json_object" },
       temperature: 0,
       max_completion_tokens: 2400,
-      messages: buildMessages(extractedSkills, roleToClassify),
+      messages: buildMessages(
+        extractedSkills,
+        roleToClassify,
+        [...approvedByRequirement.values()],
+      ),
     });
     const generatedContent = completion.choices[0]?.message?.content;
 
@@ -305,7 +400,10 @@ export async function POST(request: Request) {
   let validatedRoadmap: ReturnType<typeof validateRoadmapResponse>;
 
   try {
-    const parsedResponse = normalizeGeneratedRoadmap(JSON.parse(content));
+    const parsedResponse = normalizeGeneratedRoadmap(
+      JSON.parse(content),
+      approvedByRequirement,
+    );
     validatedRoadmap = validateRoadmapResponse(
       parsedResponse,
       extractedSkills,

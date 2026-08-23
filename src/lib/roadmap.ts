@@ -20,6 +20,40 @@ function canonicalKey(value: string) {
   return value.toLowerCase().trim().replace(/\s+/g, " ");
 }
 
+const EQUIVALENT_SKILL_GROUPS = [
+  ["React", "React.js", "ReactJS"],
+  ["Node", "Node.js", "NodeJS"],
+  ["Express", "Express.js", "ExpressJS"],
+  ["Vue", "Vue.js", "VueJS"],
+  ["Next", "Next.js", "NextJS"],
+  ["Nuxt", "Nuxt.js", "NuxtJS"],
+  ["PostgreSQL", "Postgres"],
+  [
+    "REST API",
+    "REST APIs",
+    "RESTful API",
+    "RESTful APIs",
+    "REST API Development",
+    "RESTful API Development",
+  ],
+  ["HTML/CSS", "HTML and CSS", "HTML & CSS"],
+  ["AWS", "Amazon Web Services"],
+  ["GCP", "Google Cloud Platform"],
+] as const;
+
+const EQUIVALENT_SKILL_KEYS = new Map<string, string>();
+
+for (const [groupIndex, group] of EQUIVALENT_SKILL_GROUPS.entries()) {
+  for (const skill of group) {
+    EQUIVALENT_SKILL_KEYS.set(canonicalKey(skill), `group:${groupIndex}`);
+  }
+}
+
+function comparableSkillKey(value: string) {
+  const key = canonicalKey(value);
+  return EQUIVALENT_SKILL_KEYS.get(key) ?? key;
+}
+
 function escapeRegExp(value: string) {
   return value.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
 }
@@ -92,11 +126,11 @@ export function findExactCoveredSkills(
   requiredSkills: string[],
 ): CoveredSkill[] {
   const extractedByKey = new Map(
-    extractedSkills.map((skill) => [canonicalKey(skill), skill]),
+    extractedSkills.map((skill) => [comparableSkillKey(skill), skill]),
   );
 
   return requiredSkills.flatMap((requiredSkill) => {
-    const evidenceSkill = extractedByKey.get(canonicalKey(requiredSkill));
+    const evidenceSkill = extractedByKey.get(comparableSkillKey(requiredSkill));
 
     return evidenceSkill ? [{ requiredSkill, evidenceSkill }] : [];
   });
